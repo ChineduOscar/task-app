@@ -1,0 +1,19 @@
+'use client';
+
+import { ToastContainer } from 'react-toastify';
+import 'react-toastify/dist/ReactToastify.css';
+
+export default function ToastProvider() {
+  return (
+    <ToastContainer
+      position='bottom-right'
+      autoClose={1000}
+      newestOnTop={false}
+      closeOnClick
+      draggable
+      pauseOnHover={false}
+      theme='dark'
+      className='custom-toast'
+    />
+  );
+}
